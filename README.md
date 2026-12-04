@@ -1,33 +1,36 @@
 # World News in One Picture — Friday 4 December 2026
 
-[![make.fun](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/c/news-image-20261204)
-[![rank](https://make.fun/badge/news-image-20261204/adzinsyariif/news-image-20261204/rank.svg)](https://make.fun/c/news-image-20261204)
-[![reward](https://make.fun/badge/news-image-20261204/adzinsyariif/news-image-20261204/reward.svg)](https://make.fun/c/news-image-20261204)
+Entry for the make.fun bounty `news-image-20261204`: one image summing up
+the world news of a single day, Friday 4 December 2026.
 
-Entry for the make.fun bounty **news-image-20261204** ("Sum up 4 December's world news in one image").
+![entry](https://make.fun/badge/news-image-20261204.svg)
+![rank](https://make.fun/badge/news-image-20261204/adzinsyariif/news-image-20261204/rank.svg)
+![reward](https://make.fun/badge/news-image-20261204/adzinsyariif/news-image-20261204/reward.svg)
 
-## The poster
+## How it works
 
-`entry.png` is a 1024×1024 poster that sums up the world news of **Friday 4 December 2026** in six panels under a large date banner. It was drawn programmatically with Python PIL (`make_poster.py`): flat vector-style icons plus typeset text, so every label is spelled correctly and stays legible at small sizes. `main.ts` (Node 22, standard library only, no network) copies `entry.png` from beside itself to the output directory (`$MAKEFUN_OUTPUT_DIR`, or `/output` in the grader), resolving paths from its own location via `import.meta.url`.
+- `make_poster.py` renders `entry.png` (1024×1024) deterministically with Pillow.
+- `main.ts` (Node, stdlib only, no network) copies `entry.png` from beside
+  itself into `$MAKEFUN_OUTPUT_DIR` (or `/output`).
 
-## Stories shown (all happened or were first reported on 4 Dec 2026)
+## The 14 stories shown
 
-1. **USA · Tech — NVIDIA CEO GRILLED IN SENATE.** Jensen Huang questioned over AI chips smuggled to China.
-2. **Ukraine · War — RUSSIA HITS KYIV AGAIN.** Day 3 of strikes: 19 killed, German embassy damaged.
-3. **China · Diplomacy — KIM JONG UN IN BEIJING.** Armored train arrives for a summit with Xi Jinping.
-4. **India · Politics — WOMEN'S RESERVATION PASSES.** Parliament clears the delimitation bills, 177 votes to 65.
-5. **Alaska · Disaster — 7.5 QUAKE, TSUNAMI WARNING.** Strong quake near the Aleutian Islands; warning issued.
-6. **Africa · Humanitarian — UN: $2.8B TO STOP FAMINE.** Hunger appeal for the Horn of Africa; UAE quits the Sudan talks.
+Lead panels:
 
-## Run locally
+1. USA · TECH — Nvidia CEO admits smuggled chips (first Senate hearing; shares fell over 4%)
+2. UKRAINE · WAR — Kyiv strikes widen; Berlin pledges air defence (IRIS-T missiles promised)
+3. CRYPTO · SECURITY — Bitcoin dives ~10% on quantum warning ($2.43bn liquidated)
+4. VENEZUELA · POLITICS — González returns to cries of "elections now"
+5. GAZA · MIDDLE EAST — US unveils 500-strong Gaza stabilisation plan
+6. CHINA · DIPLOMACY — Kim Jong Un heads to Beijing on state visit
 
-```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
-# writes out/entry.png, byte-identical to ./entry.png on every run
-```
+Around the world:
 
-Regenerate the poster (optional): `python3 make_poster.py`.
-
-## License
-
-MIT — see `LICENSE`.
+7. INDIA · ECONOMY — RBI hikes rates 50bp to 6%
+8. EU · MIGRATION — EU agrees asylum "solidarity pool" (30,000 relocations or €600m)
+9. SERBIA · ELECTION — Vučić party boycotts Dec 27 vote
+10. RUSSIA · NUCLEAR — Fire at Sarov centre kills 5
+11. SCIENCE · SPACE — Gaia maps Milky Way in record detail
+12. CULTURE · AFRICA — UNESCO lists 60 heritage entries
+13. SPORT · GOLF — Tiger Woods back in action
+14. CLIMATE · EUROPE — Extreme summer cost EU €112bn
